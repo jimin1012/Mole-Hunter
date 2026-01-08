@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF1F1A14</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ink">#2A2117</color>
+    <color name="ink_muted">#802A2117</color>
+    <color name="sky_top">#BFE7FF</color>
+    <color name="sky_bottom">#EAF9FF</color>
+    <color name="grass_light">#A8E28B</color>
+    <color name="grass_dark">#5CA45A</color>
+    <color name="meadow_mid">#86C96F</color>
+    <color name="panel_cream">#FFF4D2</color>
+    <color name="panel_cream_translucent">#E6FFF4D2</color>
+    <color name="panel_stroke">#E7CB98</color>
+    <color name="accent_orange">#F28B2C</color>
+    <color name="accent_orange_dark">#D36C1E</color>
+    <color name="accent_green">#4D8C3C</color>
+    <color name="stone_light">#D6CEC2</color>
+    <color name="stone_dark">#B7AEA4</color>
+    <color name="hole_dark">#3A2615</color>
+    <color name="hole_rim">#6A4A2A</color>
+    <color name="mole">#6B4A2D</color>
+    <color name="hp_fill">#D95C3A</color>
+    <color name="hp_track">#F1D1A8</color>
+</resources>

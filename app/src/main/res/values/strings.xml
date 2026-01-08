@@ -1,0 +1,36 @@
+﻿<resources>
+    <string name="app_name">Mole Hunter</string>
+    <string name="lobby_title">Mole Hunter</string>
+    <string name="score_format">Score: %1$d</string>
+    <string name="time_format">Time: %1$ds</string>
+    <string name="money_format">Coins: %1$d</string>
+    <string name="hammer_format">Hammer Lv.%1$d</string>
+    <string name="score_placeholder">Score: 0</string>
+    <string name="time_placeholder">Time: 30s</string>
+    <string name="money_placeholder">Coins: 0</string>
+    <string name="hammer_placeholder">Hammer Lv.1</string>
+    <string name="stage_info_placeholder">Stage 1 · Target 0 · HP 0</string>
+    <string name="mole_health_placeholder">Mole HP: --</string>
+    <string name="mole_health_format">Mole HP: %1$d/%2$d</string>
+    <string name="status_ready">Tap Start</string>
+    <string name="status_playing">Whack the mole!</string>
+    <string name="status_game_over">Game over</string>
+    <string name="start">Start</string>
+    <string name="restart">Restart</string>
+    <string name="start_game">Start Game</string>
+    <string name="map_title">Select Stage</string>
+    <string name="map">Map</string>
+    <string name="back_to_lobby">Back to Lobby</string>
+    <string name="stage_format">Stage %1$d</string>
+    <string name="stage_locked">Locked</string>
+    <string name="stage_placeholder">Stage</string>
+    <string name="stage_info_format">Stage %1$d · Target %2$d · HP %3$d</string>
+    <string name="stage_cleared_toast">Stage %1$d cleared! +%2$d coins</string>
+    <string name="stage_failed_toast">Stage %1$d failed. Target %2$d</string>
+    <string name="upgrade_hammer">Upgrade Hammer</string>
+    <string name="upgrade_hammer_cost">Upgrade Hammer (%1$d)</string>
+    <string name="upgrade_success">Hammer upgraded to Lv.%1$d</string>
+    <string name="upgrade_failed">Not enough coins</string>
+    <string name="game_over_toast">Game over! Score: %1$d</string>
+    <string name="mole_hole_desc">Mole hole</string>
+</resources>
